@@ -275,9 +275,14 @@ function aviso(t){const e=$("toast");e.textContent=t;e.classList.add("show");set
 banners();cargar();extras();pintar();
 </script>
   <footer id="devoluciones" style="margin-top:40px;padding:24px;border-top:1px solid #334155;font-size:14px;line-height:1.6;">
-  <p><strong>Política de devoluciones y cambios — BTR Motos:</strong> Aceptamos devoluciones y cambios en un plazo de hasta 15 días calendario desde la entrega, sin instalar, en empaque original y sin daños por mala manipulación.</p>
-  <p><strong>Importante:</strong> En partes eléctricas no hay garantía.</p>
-  <p><a href="devoluciones.html" style="color:#60a5fa;text-decoration:underline;">Ver política de devoluciones completa</a></p>
-</footer>
+    <p><strong>Política de devoluciones y cambios — BTR Motos:</strong> Aceptamos devoluciones y cambios en un plazo de hasta 15 días calendario desde la entrega, sin instalar, en empaque original y sin daños por mala manipulación.</p>
+    <p><strong>Importante:</strong> En partes eléctricas no hay garantía.</p>
+    <p><a href="devoluciones.html" style="color:#60a5fa;text-decoration:underline;">Ver política de devoluciones completa</a></p>
+  </footer>
+
+<script>
+  function aviso(t){const e=$("toast");e.textContent=t;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),1800)}
+  banners();cargar();extras();pintar();
+</script>
 </body>
 </html>
